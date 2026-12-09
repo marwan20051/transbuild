@@ -1,0 +1,5 @@
+# Exclude personal exported card PNGs & OS junk
+TransBuild Business Card.png
+Fayrouz*.png
+Thumbs.db
+.DS_Store
